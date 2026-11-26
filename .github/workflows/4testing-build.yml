@@ -131,8 +131,7 @@ jobs:
         REPORT_DIR="reports/${BRANCH:-release/v${VERSION}}"
         TMP_FILE=$(mktemp)
         for KEY in \
-          "${REPORT_DIR}/${BUILD_NUMBER}/desktop.html" \
-          "${REPORT_DIR}/latest/desktop.html"
+          "${REPORT_DIR}/${BUILD_NUMBER}/desktop.html"
         do
           echo "Updating s3://${S3_BUCKET}/${KEY}"
 
